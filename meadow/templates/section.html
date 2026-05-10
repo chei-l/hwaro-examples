@@ -36,11 +36,11 @@
 {% if paginator %}
 <nav class="pagination">
   {% if paginator.previous_page %}
-    <a href="{{ paginator.previous_page_url }}" class="pagination-link">Newer</a>
+    <a href="{{ base_url }}{{ paginator.previous_page_url }}" class="pagination-link">Newer</a>
   {% endif %}
   <span class="pagination-info">{{ paginator.current_page }} / {{ paginator.total_pages }}</span>
   {% if paginator.next_page %}
-    <a href="{{ paginator.next_page_url }}" class="pagination-link">Older</a>
+    <a href="{{ base_url }}{{ paginator.next_page_url }}" class="pagination-link">Older</a>
   {% endif %}
 </nav>
 {% endif %}

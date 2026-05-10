@@ -1,0 +1,12 @@
+Fix 404 risks and expand sparse content (batch 18)
+
+- meadow: prefix bare paginator URLs with {{ base_url }} in section.html
+- megawatt: no changes needed
+- memoir: prefix bare paginator URLs with {{ base_url }} in section.html
+- mercury: no changes needed
+- meridian: add missing tags index page
+- meridian-docs: no changes needed
+- meridiem: add 1 post so posts has 3
+- meta-analysis: no changes needed
+- meteor: no changes needed
+- methods-paper: no changes needed
